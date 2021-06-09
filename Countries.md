@@ -19,12 +19,12 @@
 ### South America
 * Republic of Rio da Prata ⭐
 * Kingdom of Colômbia
-* New Italy 🔒❤️
+* New Italy (Castilla la Nueva) 🔒❤️
 * Viconia (Viconnië) 🔒❤️🚩
 
 ### North America
-* Galilea Maggiore 🔒❤️
-* Galilea Marittima 🔒❤️
+* Galilea Maggiore (Galilea la Grande) 🔒❤️
+* Galilea Marittima (Zee-Galilea) 🔒❤️
 * Louisiane 🔒❤️
 * Cascadie 🔒❤️
 * Méchico 🔒💔🚩
