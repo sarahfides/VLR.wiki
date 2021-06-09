@@ -31,3 +31,7 @@
 * Califórnia 🔒💔🔥
 * Newfoundland 🔒💔
 * Illinois 🔒💔
+
+### Australia and New Zeeland
+* Montefertia 🔒❤️🚩
+* New Holland 🔒❤️
