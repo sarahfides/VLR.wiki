@@ -1,0 +1,1 @@
+_**L'Italia s'è Desta!**_ is an alternate reality mod for Victoria 2 based on a Europa Universalis 4 campaign. 
