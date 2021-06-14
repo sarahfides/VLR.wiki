@@ -10,10 +10,10 @@
 ### Europe
 * Italian Republic ⭐📍🔥
 * French Empire ⭐🔥
-* Austrian Republic 🚩(🔥)
+* Austrian Empire ⭐🚩
 * Kingdom of Portugal ⭐🚩
 * British Empire ⭐
-* Kingdom of Aragon ⭐
+* Kingdom of Aragon
 * Russian Empire ⭐
 
 ### South America
