@@ -1,0 +1,16 @@
+==Colonial Affairs==
+<code>2110001</code> - <code>2110199</code>
+These events deal with the management of colonies that have not become independent. They mainly revolve around issues of political cohesion, as well as the expansion of existing colonies into uncolonised lands which they consider to be their cores. 
+
+===Colonial Transfers===
+<code>2110001</code> - <code>2110004</code> Colonial nations in the Americas have cores on all the territory they hold in 1812, as well as on nearby uncolonised territories. When the metropole colonises a territory that is also a core of one of its colonial subjects, the subject(s) will get an event requesting that the cores be transferred to them. The metropole can accept or refuse this request. 
+
+===The Mexican War===
+<code>2110011</code> - <code>2110019</code> The geopolitical situation in Méchico in 1812 is one of near-total collapse of the local colonial authorities. The Portuguese Revolution in the late 1700s lead to numerous rebellions in the various Portuguese colonies, leading to the independence of Ria da Prata and Colômbia. In the midst of this, native american uprisings, as well as a French invasion, have carved away at the territorial integrity of Méchico. By 1830, there is an increasing likelihood that France will attempt to annex all of Portuguest Méchico into it's own colony, Méchique. This war will largely decide on the direction of Méchico for the rest of the game, with it either remaining Portuguese or becoming a French colony.
+
+===Colonial Management===
+<code>2110101</code> - <code>2110199</code>
+
+====Abolitionism====
+====Slavery Legalisation====
+====Regime Change====
