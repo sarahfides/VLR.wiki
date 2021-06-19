@@ -1,3 +1,5 @@
+Test
+
 ==Colonial Affairs==
 <code>2110001</code> - <code>2110199</code>
 These events deal with the management of colonies that have not become independent. They mainly revolve around issues of political cohesion, as well as the expansion of existing colonies into uncolonised lands which they consider to be their cores. 
@@ -9,8 +11,11 @@ These events deal with the management of colonies that have not become independe
 <code>2110011</code> - <code>2110019</code> The geopolitical situation in Méchico in 1812 is one of near-total collapse of the local colonial authorities. The Portuguese Revolution in the late 1700s lead to numerous rebellions in the various Portuguese colonies, leading to the independence of Ria da Prata and Colômbia. In the midst of this, native american uprisings, as well as a French invasion, have carved away at the territorial integrity of Méchico. By 1830, there is an increasing likelihood that France will attempt to annex all of Portuguest Méchico into it's own colony, Méchique. This war will largely decide on the direction of Méchico for the rest of the game, with it either remaining Portuguese or becoming a French colony.
 
 ===Colonial Management===
-<code>2110101</code> - <code>2110199</code>
+<code>2110101</code> - <code>2110199</code> There are a number of events designed to force colonies to conform more with the policies of the metropole, particularly on issues of self-governance and slavery. If a colony strays too far from the metropole's own policies, as a lot of the New World colonies do at the start of the game, the metropole will attempt to enforce conformity throughout the Empire, which may cause colonies to seek independence instead.
 
 ====Abolitionism====
+<code>2110101</code> - <code>2110105</code> If the metropole has decided to abolish slavery and the colonies are still allowing it, an event will fire which will ask the metropole to deal with this issue. The metropole can either ignore it, causing anger in abolitionist colonies, or it can abolish slavery throughout the Empire, causing anger in slaver colonies. When a colonial power abolishes slavery, it causes abolitionism to rise by 10% in Secondary and Great Powers that have not yet abolished it.
+
 ====Slavery Legalisation====
+<code>2110106</code> - <code>2110110</code> If the metropole has legalised slavery but a colony has abolished it, it will get an event which will ask it to either legalise or abolish slavery throughout the Empire. Depending on whether the active policy in the metropole is slavery or 'freedom of the womb',  colonies will get an event asking then to conform. The metropole can also choose to abolish slavery instead, which will fire an event from the Abolitionism event chain. Liberal, Communist, Anarcho-Liberal, and Socialist governments will always choose to abolish slavery, while Reactionary and Fascist governments will always enforce whatever law is active in the metropole. If slavery is re-legalised in a colony, all non-primary and non-accepted pops will turn to slave pops. 
 ====Regime Change====
